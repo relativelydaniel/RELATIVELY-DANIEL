@@ -1,6 +1,8 @@
-Aspiring Data Scientist with a focus on Mathematical and Predictive Modelling. 
+Aspiring Data Scientist and Content Creator with a focus on Mathematical and Predictive Modelling. 
 
-Currently developing: SWAT pt 2 - Energy and Currency Case Study | AWS + Cloud Computing Projects
+Currently developing: NTH - Encrypt Inc. | SWAT DASH | Probe: Telemetry Watermark
+
+I am hard of hearing, which is reflected in Doppler (DHHL) -- a HCI backed simulator which explores computational linguistics in a particulary speech based context
 
 ## Skills / Tech Stack:
  
