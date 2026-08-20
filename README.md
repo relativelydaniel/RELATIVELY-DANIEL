@@ -8,6 +8,6 @@ I am hard of hearing, which is reflected in Doppler (DHHL) -- a HCI backed simul
  
 Data & ML: Python (Pandas, Numpy, Scikit-learn, etc.), SQL, Time-series analysis.
 
-Game Theory: NashPy, Mesa
+Game Theory: NashPy
 
 Tools: PostgreSQL, DBeaver, Git / GitHub
