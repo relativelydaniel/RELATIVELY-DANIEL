@@ -1,4 +1,4 @@
-Aspiring Data Scientist / Automation Engineer and Content Creator with a thematic focus on Mathematical and Predictive Modelling. 
+Aspiring DevRel / Solutions Engineer and Content Creator with a thematic focus on applied data and automation in infrastructure 
 
 Currently developing: SWAT Energy + Encrypt Inc.
 
