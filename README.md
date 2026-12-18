@@ -1,4 +1,4 @@
-Aspiring DevRel / Solutions Engineer and Content Creator with a thematic focus on applied data and automation in infrastructure 
+Aspiring Technical Marketer / Solutions Architect and Content Creator with a thematic focus on applied data and automation in infrastructure 
 
 Currently developing: SWAT Energy + Encrypt Inc.
 
